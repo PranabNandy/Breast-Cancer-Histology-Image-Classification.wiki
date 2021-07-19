@@ -52,15 +52,15 @@ Welcome to the Breast-Cancer-Histology-Image-Classification wiki!
 
 ## Month 9 (March 2019)
 
-* Understand the need for Macenkro Strain Normalization for Bio-medical images
-
-* Explore the DenseNet Architecure
-
-## Month 10 (Apr 2019)
+* Explore the DenseNet Architecture
 
 * Designed a DenseNet Architecture to improve the performance
 
+## Month 10 (Apr 2019)
+
 * Train and Test the model in Google Cloud 
+
+* Prepare the Project Report and Presentation
 
 
   
