@@ -46,9 +46,9 @@ Welcome to the Breast-Cancer-Histology-Image-Classification wiki!
 
 ## Month 8 (February 2019)
 
-* Explore the VGG 16 Architecture
+* Explore the Residural Network (52 layers) Architecture
 
-* Designed a VGG 16 Architecture to improve the performance
+* Designed a Residual Networks Architecture to improve the performance
 
 ## Month 9 (March 2019)
 
